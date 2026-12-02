@@ -1,3 +1,4 @@
+git status -> check status
 git init -> initialize git in folder (only if new repo)
 git add . -> track all files
 git commit -m "added txt file" -> save to git history
